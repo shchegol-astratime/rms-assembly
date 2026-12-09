@@ -9,6 +9,7 @@ wms:
 
 dispatch:
  status_poll_interval: 1s
+ wait_timeout: 5m
 
 logging:
  level: INFO
