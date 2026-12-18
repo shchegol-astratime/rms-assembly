@@ -6,7 +6,7 @@ x-rms: &rms
  environment:
    RMS_CONFIG: /etc/rms/rms.yaml
    RMS_DB_DSN: ${RMS_DB_DSN:-postgresql://rms:rms@localhost:${RMS_POSTGRES_HOST_PORT:-55432}/rms}
-   RMS_WMS__BASE_URL: ${RMS_WMS__BASE_URL:?задайте адрес WMS, например http://wms.local/api}
+   RMS_WMS__BASE_URL: ${RMS_WMS__BASE_URL:?задайте адрес WMS, например http://wms.local}
    RMS_WMS__STORE_ID: ${RMS_WMS__STORE_ID:?задайте номер торговой точки в WMS}
    RMS_DARKSTORE_DB_URL__BASE_URL: ${RMS_DARKSTORE_DB_URL__BASE_URL:?задайте адрес API DarkstoreDB}
    RMS_DARKSTORE_DB_TOKEN: ${RMS_DARKSTORE_DB_TOKEN:-}
