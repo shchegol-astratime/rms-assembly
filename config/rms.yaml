@@ -24,5 +24,6 @@ database:
 http:
  host: 0.0.0.0
  port: 8080
+ allow_manual_unloading: true
 
 shutdown_grace: 10s
